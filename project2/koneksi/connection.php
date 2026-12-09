@@ -2,9 +2,9 @@
 header("Content-Type: application/json; charset=UTF-8");
 
 $host     = "localhost";
-$dbname   = "db_nexatech";
-$username = "root";
-$password = "";
+$dbname   = "public.layanan";
+$username = "pturnip05-eng's";
+$password = "yVF6!zrkipJ7UF?";
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password);
